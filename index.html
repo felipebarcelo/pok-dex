@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex Clásica</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="Pokeball_icon-icons.com_67533.ico" type="image/png">
+
+</head>
+<body>
+  <div class="pokedex">
+    <div class="screen">
+      <div id="pokemon-display">
+        <h2>Pokédex</h2>
+        <p>Ingresa un nombre o número</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Ej: pikachu o 25">
+      <button onclick="buscarPokemon()">🔍 Buscar</button>
+    </div>
+
+    <div class="buttons">
+      <div class="btn red"></div>
+      <div class="btn blue"></div>
+      <div class="btn green"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
